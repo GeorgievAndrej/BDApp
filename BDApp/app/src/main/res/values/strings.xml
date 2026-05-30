@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">BDApp</string>
+    <string name="tab_services">Services</string>
+    <string name="tab_fun">Fun</string>
+    <string name="tab_industry">Industry</string>
+    <string name="tab_education">Education</string>
+    <string name="search_hint">Search...</string>
+    <string name="save">Save</string>
+    <string name="name">Name</string>
+    <string name="address">Address</string>
+    <string name="latitude">Latitude</string>
+    <string name="longitude">Longitude</string>
+    <string name="email">Email address</string>
+    <string name="telephone">Telephone</string>
+    <string name="website">Web site</string>
+    <string name="category">Category</string>
+</resources>
